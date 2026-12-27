@@ -37,6 +37,7 @@ This repository provides a collection of AI tools that enhance various aspects o
 | **Text to Real-Time Image**      | Leonardo.ai      | [Website](https://leonardo.ai) |
 | **Prompt to Music**              | Suno.com         | [Website](https://suno.com) |
 | **Video Language Dubbing**       | Akool.com        | [Website](https://www.akool.com) |
+| **Photo to Social Caption** | Sofia | [Website](https://www.sofia-post.com/en) |
 | **Trending Hashtags by Video**   | Polly.ai         | [Website](https://www.polly.ai) |
 | **Script for Reels & YouTube Videos** | Hypernatural.ai | [Website](https://hypernatural.ai) |
 | **Paragraph to Visuals for PPT** | Napkin.ai        | [Website](https://napkin.ai) |
