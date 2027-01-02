@@ -33,6 +33,7 @@ This repository provides a collection of AI tools that enhance various aspects o
 | **Background Remover, Image Upscaler, Eraser** | Pixelcut | [Website](https://www.pixelcut.ai) |
 | **Script to Voiceover**          | ElevenLabs.io     | [Website](https://elevenlabs.io) |
 | **Image to Video by Prompt**     | Hyper.ai         | [Website](https://hyper.ai) |
+| **Photo to Video with Camera Directions** | GenPlenty | [Website](https://genplenty.com/) |
 | **Text to Image**                | DecoHere.ai       | [Website](https://decohere.ai) |
 | **Text to Real-Time Image**      | Leonardo.ai      | [Website](https://leonardo.ai) |
 | **Prompt to Music**              | Suno.com         | [Website](https://suno.com) |
